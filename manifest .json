@@ -1,0 +1,14 @@
+{
+  "name": "Water C3 01",
+  "version": "1.0.2",
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "ota": {
+        "md5": "4f1b767ca1e01264428759b55694f780",
+        "path": "https://gitee.com/segmented-realm/water-ota/raw/master/water--c3--01-firmware.ota.bin",
+        "summary": "固件更新"
+      }
+    }
+  ]
+}
